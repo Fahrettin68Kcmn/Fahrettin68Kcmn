@@ -1,16 +1,14 @@
-## Hi there 👋
+# Merhaba, ben Fahrettin Kocaman 👋
 
-<!--
-**Fahrettin68Kcmn/Fahrettin68Kcmn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kocaeli Üniversitesi Mekatronik Mühendisliği öğrencisiyim.
+Görüntü işleme ve bilgisayarlı görü üzerine çalışıyorum.
 
-Here are some ideas to get you started:
+## İlgi Alanlarım
+- Görüntü işleme (OpenCV, Python)
+- Gömülü sistemler ve robotik
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projelerim
+- [OpenCV Görüntü İşleme Çalışmalarım]
+
+## İletişim
+- E-posta: kcmnfahrettin@gmail.com
