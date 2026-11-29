@@ -1,14 +1,7 @@
-# Merhaba, ben Fahrettin Kocaman 👋
+# Hi, I'm Fahrettin Kocaman 👋
 
-Kocaeli Üniversitesi Mekatronik Mühendisliği öğrencisiyim.
-Görüntü işleme ve bilgisayarlı görü üzerine çalışıyorum.
+Mechatronics Engineering student at Kocaeli University.
+Learning image processing and computer vision with Python and OpenCV.
 
-## İlgi Alanlarım
-- Görüntü işleme (OpenCV, Python)
-- Gömülü sistemler ve robotik
-
-## Projelerim
-- [OpenCV Görüntü İşleme Çalışmalarım]
-
-## İletişim
-- E-posta: kcmnfahrettin@gmail.com
+## Projects
+- [OpenCV Computer Vision Examples](https://github.com/Fahrettin68Kcmn/opencv-goruntu-isleme)
